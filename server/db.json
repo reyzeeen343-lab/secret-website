@@ -1,0 +1,9 @@
+{
+  "passwords": {
+    "admin": "zee",
+    "user": "qwerty321"
+  },
+  "userAccess": {
+    "isUsed": true
+  }
+}
